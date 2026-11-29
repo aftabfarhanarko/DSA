@@ -46,7 +46,6 @@ class DoublyLinkedList {
     console.log("Forward:", output + "null");
   }
 
-  // 4. Backward Traversal (Move from Tail to Head)
   backwardTraversal() {
     let current = this.tail; // Start traversal from the tail
     let output = "Tail -> ";

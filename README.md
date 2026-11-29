@@ -1,6 +1,6 @@
 # DSA Learning Roadmap
 
-এই repository-তে C++ দিয়ে Data Structures and Algorithms (DSA) শেখার ও practice করার roadmap রাখা হয়েছে। প্রতিটি checkbox topic শেষ হলে `[x]` করে দাও এবং সেই topic-এর code repository-তে রাখো।
+This repository contains a roadmap for learning and practicing Data Structures and Algorithms (DSA) using C++ and JavaScript. Mark each checkbox as [x] once a topic is completed, and add the corresponding code to the repository.
 
 ## Progress
 
