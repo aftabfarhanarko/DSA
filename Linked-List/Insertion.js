@@ -23,6 +23,21 @@ function insertionTail(head, data) {
   return head;
 }
 
+function deletedNode(head , target){
+    if(!head) return null;
+    if(head.data === target) return head.next;
+
+    let current = head;
+    while(current.next && current.next.data !== target){
+        current = current.next
+    };
+
+    if(current.next){
+        current.next = current.next.next
+    }
+  return head
+}
+
 let head = null;
 head = insertionHead(head, "OKKK");
 head = insertionHead(head, "Play");
